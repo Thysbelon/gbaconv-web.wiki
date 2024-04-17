@@ -1,1 +1,1 @@
-["How to Convert 4GS and DSZ save files to and from SAV" blog post](https://thysbelon.github.io/2023/03/07/How-to-Convert-4GS-and-DSZ-save-files-to-and-from-SAV)
+["How to Convert 4GS and DSZ save files to and from SAV" blog post](https://thysbelon.github.io/Blog/2023-3-7/How-to-Convert-4GS-and-DSZ-save-files-to-and-from-SAV.html)
